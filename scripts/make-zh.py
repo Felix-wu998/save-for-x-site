@@ -76,10 +76,10 @@ PAGES = {
     "5 downloads free": "5 次免费下载",
     "Real downloads before you decide.": "先真正下载几次，再决定。",
     "Planned lifetime access. No subscription.": "计划中的永久使用权。无订阅。",
-    "Browse normally. Posts with a video or GIF get a download button; every non-promoted post gets a screenshot button. The extension confirms what is actually downloadable before offering it.":
-        "照常刷推。含视频或 GIF 的帖子会出现下载按钮，所有非推广帖都会出现截图按钮。扩展会先确认到底有什么可下载，再决定是否提供。",
-    "Eligible video posts receive a small download control beside X's More menu.":
-        "符合条件的视频帖，会在 X 的「更多」菜单旁出现一个小的下载控件。",
+    "Browse normally. Posts with images, a video or a GIF get a download button; every non-promoted post gets a screenshot button. The extension confirms what is actually downloadable before offering it.":
+        "照常刷推。含图片、视频或 GIF 的帖子会出现下载按钮，所有非推广帖都会出现截图按钮。扩展会先确认到底有什么可下载，再决定是否提供。",
+    "Posts with images, a video or a GIF get a small download control beside X's More menu.":
+        "含图片、视频或 GIF 的帖子，会在 X 的「更多」菜单旁出现一个小的下载控件。",
     "We choose the best": "我们替你挑最好的",
     "The extension checks every available direct MP4 and selects the highest bitrate.":
         "扩展会检查所有可用的直连 MP4，选出码率最高的那个。",
@@ -299,8 +299,8 @@ PAGES = {
         "下载结果与独立获取的最高画质样本逐字节一致。",
     "Interface renders correctly in 25 languages, including right-to-left layouts.":
         "界面在 25 种语言下渲染正常，包含从右向左的排版。",
-    "Promoted posts get no buttons. Posts the public endpoint cannot read show a disabled button explaining why.":
-        "推广帖不显示任何按钮。公开接口读不到的帖子会显示禁用状态的按钮并说明原因。",
+    "Promoted posts get no buttons. Posts marked sensitive by X show a disabled download button explaining why.":
+        "推广帖不显示任何按钮。被 X 标为敏感内容的帖子会显示禁用状态的下载按钮并说明原因。",
     "Complete Dodo Payments compliance review and account verification.":
         "完成 Dodo Payments 的合规审核与账户验证。",
     "Implement and test checkout, entitlement activation, restoration, and refund revocation.":
