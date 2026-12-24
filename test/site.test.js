@@ -70,11 +70,13 @@ test("homepage contains the approved value proposition and honest launch state",
   assert.match(html, /highest-bitrate MP4 X still serves/i);
   assert.match(html, /real \.gif/i);
   assert.match(html, /screenshot/i);
-  // 定价从「3 次试用 + $2.99」改为「截图永久免费 + 5 次下载试用 + $5.99」，
-  // 原因是固定手续费让低价的有效抽成畸高（$2.99 时 17.4%）。断言随之更新。
-  assert.match(html, /5 downloads free/i);
+  // 定价（2026-12-24）：图片和截图永久免费，视频与 GIF 每天免费 3 次，$9.99 买断，
+  // 首月 $5.99。每笔固定 $0.40 手续费让低价的有效抽成畸高，所以不再往下定。
+  assert.match(html, /3 free every day/i);
+  assert.match(html, /Images and screenshots are free/i);
   assert.match(html, /Screenshots always free/i);
-  assert.match(html, /\$5\.99/);
+  assert.match(html, /\$9\.99 once/);
+  assert.doesNotMatch(html, /\$3\.99|5 free/);
   assert.match(html, /Join the launch list/i);
   assert.doesNotMatch(html, /Buy now|Add to Chrome|Get it on Chrome Web Store/i);
   assert.match(html, /Payments open after compliance review/i);
