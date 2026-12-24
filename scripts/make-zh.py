@@ -129,19 +129,20 @@ PAGES = {
 "privacy.html": {
     "Privacy Policy — Save for X": "隐私政策 — Save for X",
     "Privacy Policy": "隐私政策",
-    "Last updated December 23, 2026": "最后更新：2026 年 12 月 23 日",
-    "Save for X performs its narrow saving function without a developer-operated server, analytics tracker, advertising system, or user account. Videos, GIFs and screenshots are all handled on your own device.":
-        "Save for X 只做保存这一件事，没有开发者运营的服务器、分析跟踪、广告系统或用户账号。视频、GIF 与截图全部在你自己的设备上处理。",
+    "Last updated December 24, 2026": "最后更新：2026 年 12 月 24 日",
+    "Save for X performs its narrow saving function without a developer-operated server, analytics tracker, advertising system, or user account. Images, videos, GIFs and screenshots are all handled on your own device.":
+        "Save for X 只做保存这一件事，没有开发者运营的服务器、分析跟踪、广告系统或用户账号。图片、视频、GIF 与截图全部在你自己的设备上处理。",
     "Data processed": "处理的数据",
     "Storage and sharing": "存储与分享",
     "Permissions": "权限",
     "Your control": "你的控制权",
     "Permission purposes": "各项权限的用途",
-    "When you browse x.com or twitter.com, the extension examines the public post structure currently displayed by X to determine whether a post contains an eligible public video or GIF, and to place its buttons. It processes public post links and post IDs for this purpose. It does not read direct messages, typed input, or browsing history.":
-        "当你浏览 x.com 或 twitter.com 时，扩展会检查 X 当前展示的公开帖子结构，判断帖子里是否有可保存的公开视频或 GIF，并据此放置按钮。为此它会处理公开帖子的链接与帖子 ID。它不读取私信、你输入的内容或浏览历史。",
-    "To confirm that a post contains downloadable media and to choose the highest-bitrate version, the extension reads the media list that X has already loaded into the page for that post. It makes no extra network request for this and sends the post ID to no one. Posts from protected accounts, or marked sensitive by X, are not offered for download. Video files are downloaded directly from":
-        "为确认帖子里确实有可下载的媒体、并挑出最高码率的版本，扩展会读取 X 已经为这条帖子加载到页面里的媒体清单。为此它不会产生额外的网络请求，也不会把帖子 ID 发给任何人。私密账号的帖子，以及被 X 标为敏感内容的帖子，不提供下载。视频文件直接从",
-    "to your browser.": "下载到你的浏览器。",
+    "When you browse x.com or twitter.com, the extension examines the public post structure currently displayed by X to determine whether a post or X Article contains eligible public images, videos or GIFs, and to place its buttons. It processes public post links and post IDs for this purpose. It does not read direct messages, typed input, or browsing history.":
+        "当你浏览 x.com 或 twitter.com 时，扩展会检查 X 当前展示的公开帖子结构，判断帖子或长文章里是否有可保存的公开图片、视频或 GIF，并据此放置按钮。为此它会处理公开帖子的链接与帖子 ID。它不读取私信、你输入的内容或浏览历史。",
+    "To confirm that a post contains downloadable media and to choose the highest-bitrate version, the extension reads the media list that X has already loaded into the page for that post. It makes no extra network request for this and sends the post ID to no one. Posts from protected accounts, or marked sensitive by X, are not offered for download. Images are downloaded directly from":
+        "为确认帖子里确实有可下载的媒体、并挑出最高码率的版本，扩展会读取 X 已经为这条帖子加载到页面里的媒体清单。为此它不会产生额外的网络请求，也不会把帖子 ID 发给任何人。私密账号的帖子，以及被 X 标为敏感内容的帖子，不提供下载。图片直接从",
+    ", and video files directly from": "下载，视频文件直接从",
+    ", to your browser.": "下载到你的浏览器。",
     "GIF conversion.": "GIF 转换。",
     "X serves GIFs as MP4. When you ask for a GIF, the extension reads that MP4 source from X and converts it to a real":
         "X 上的 GIF 实际是以 MP4 提供的。当你要 GIF 时，扩展会从 X 读取那个 MP4 源，并把它转换成真正的",
@@ -152,10 +153,10 @@ PAGES = {
         "当你点击某条帖子的截图按钮时，扩展会调用 Chrome 的",
     ", which returns an image of the visible area of the current tab. The extension immediately crops that image locally to the post you clicked, produces a PNG and writes it to your clipboard. Unless you turn it off in the extension popup, the PNG is also saved to Chrome's download directory. The image is processed entirely on your device, is never sent to the developer or any third party, and the extension keeps no copy of its own.":
         "，它返回当前标签页可见区域的图像。扩展随即在本地把图像裁剪为你点击的那条帖子，生成 PNG 并写入剪贴板。除非你在扩展弹窗里关闭，PNG 还会保存到 Chrome 的下载目录。图像全程在你的设备上处理，不会发送给开发者或任何第三方，扩展自己也不留副本。",
-    "The extension developer does not collect, store, sell, or share your personal data, browsing history, downloaded videos, X credentials, or public post IDs. The current product has no developer-operated analytics, advertising, account, or video-processing backend.":
-        "扩展开发者不收集、不存储、不出售、不分享你的个人数据、浏览历史、已下载的视频、X 账号凭据或公开帖子 ID。当前产品没有开发者运营的分析、广告、账号或视频处理后端。",
-    "Post IDs are used only inside your browser and are not sent to the extension developer or any third party. Video data is not sent to the extension developer. Your screenshot preferences are stored locally in Chrome.":
-        "帖子 ID 只在你的浏览器里使用，不会发送给扩展开发者或任何第三方。视频数据不会发送给扩展开发者。你的截图偏好设置保存在 Chrome 本地。",
+    "The extension developer does not collect, store, sell, or share your personal data, browsing history, downloaded media, X credentials, or public post IDs. The current product has no developer-operated analytics, advertising, account, or video-processing backend.":
+        "扩展开发者不收集、不存储、不出售、不分享你的个人数据、浏览历史、已下载的媒体、X 账号凭据或公开帖子 ID。当前产品没有开发者运营的分析、广告、账号或视频处理后端。",
+    "Post IDs are used only inside your browser and are not sent to the extension developer or any third party. Image and video data is not sent to the extension developer. Your screenshot preferences are stored locally in Chrome.":
+        "帖子 ID 只在你的浏览器里使用，不会发送给扩展开发者或任何第三方。图片和视频数据不会发送给扩展开发者。你的截图偏好设置保存在 Chrome 本地。",
     "x.com and twitter.com site access:": "x.com 与 twitter.com 站点访问：",
     "identify eligible public posts, read the media list X has loaded for them, and place the download and screenshot buttons. No logic runs on any other site.":
         "识别符合条件的公开帖子、读取 X 已为其加载的媒体清单，并放置下载与截图按钮。在其它任何网站上都不执行逻辑。",
@@ -163,8 +164,8 @@ PAGES = {
     "read the current public X post URL when the extension popup is opened.":
         "在你打开扩展弹窗时读取当前公开 X 帖子的网址。",
     "downloads:": "downloads：",
-    "save the selected direct MP4, or the locally generated GIF, to Chrome's download directory.":
-        "把选定的直连 MP4，或本地生成的 GIF，保存到 Chrome 的下载目录。",
+    "save the selected original images, direct MP4, or locally generated GIF to Chrome's download directory.":
+        "把选定的原图、直连 MP4 或本地生成的 GIF 保存到 Chrome 的下载目录。",
     "offscreen:": "offscreen：",
     "create an invisible local extension page that decodes the video and encodes the GIF on your device. It shows no interface and uploads nothing.":
         "创建一个不可见的本地扩展页面，在你的设备上解码视频、编码 GIF。它不显示任何界面，也不上传任何内容。",
@@ -184,8 +185,8 @@ PAGES = {
     "is never granted that way.": "永远不会通过这种方式被授予。",
     "Broad host access is therefore declared as an": "所以广泛主机访问被声明为",
     "optional": "可选",
-    "permission. It is not requested at install time, and downloads work fully without it. The first time you want a screenshot, you enable it yourself from the extension popup and Chrome shows its own confirmation. Once granted it is used only when you click a screenshot button, and the extension still runs only on x.com and twitter.com.":
-        "权限。安装时不会申请，没有它下载功能也完全可用。第一次需要截图时，你自己在扩展弹窗里开启，Chrome 会弹出它自己的确认框。授予之后也只在你点击截图按钮时使用，扩展依然只在 x.com 与 twitter.com 上运行。",
+    "permission. It is not requested at install time, and downloads work fully without it. The first time you click a screenshot button, or when you enable screenshots from the extension popup, Chrome shows its own confirmation. Once granted it is used only when you click a screenshot button, and the extension still runs only on x.com and twitter.com.":
+        "权限。安装时不会申请，没有它下载功能也完全可用。你第一次点击截图按钮，或在扩展弹窗里开启截图时，Chrome 会弹出它自己的确认框。授予之后也只在你点击截图按钮时使用，扩展依然只在 x.com 与 twitter.com 上运行。",
     "You can disable or remove the extension through Chrome at any time. Removing the extension stops all extension processing. Files you already downloaded remain under your control in your own download directory.":
         "你可以随时通过 Chrome 停用或移除扩展。移除后扩展的一切处理都会停止。已经下载的文件仍在你自己的下载目录里，由你掌控。",
     "This review website does not collect launch-list emails or payment information. Those workflows will receive an updated privacy disclosure before public launch.":

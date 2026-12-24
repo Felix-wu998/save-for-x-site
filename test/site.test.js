@@ -94,6 +94,8 @@ test("homepage exposes core sections and accessible interaction contracts", () =
 test("policy pages contain product-specific required clauses", () => {
   assert.match(read("privacy.html"), /does not collect, store, sell, or share/i);
   assert.match(read("privacy.html"), /video\.twimg\.com/);
+  // 扩展 1.4.0 起图片也能下载
+  assert.match(read("privacy.html"), /pbs\.twimg\.com/);
   // 扩展 1.3.1 起不再请求 X 的公开嵌入接口
   assert.doesNotMatch(read("privacy.html"), /syndication/);
   assert.match(read("terms.html"), /public content/i);
