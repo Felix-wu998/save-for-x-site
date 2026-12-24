@@ -18,7 +18,7 @@ SHARED = {
     "Pricing": "价格",
     "Trust": "信任",
     "Launch status": "上线状态",
-    "Screenshots always free": "截图永久免费",
+    "3 free trial saves": "3 次免费试用",
     "Privacy": "隐私",
     "Terms": "条款",
     "Refunds": "退款",
@@ -50,7 +50,7 @@ PAGES = {
     "None": "无",
     "Your timeline already has the buttons.": "按钮就在你的时间线里。",
     "No mystery server between you and the file.": "你和文件之间没有中间服务器。",
-    "Images and screenshots are free. Videos and GIFs are one small payment.": "图片和截图免费。视频与 GIF 只需一次小额付费。",
+    "Try it 3 times. Then pay once.": "先免费试 3 次，再一次买断。",
     "Built to save public videos, not bypass access controls.": "为保存公开内容而生，不用于绕过访问限制。",
     "Clear answers before launch.": "上线前把话说清楚。",
     "Simple planned pricing": "简单的计划定价",
@@ -59,7 +59,7 @@ PAGES = {
     "Highest-bitrate MP4 X still serves": "X 仍在提供的最高码率 MP4",
     "Unlimited video and GIF downloads": "视频与 GIF 无限下载",
     "Real .gif built on your own device": "在你自己设备上生成的真 .gif",
-    "Unlimited images and screenshots — free for everyone": "原图下载与帖子截图无限使用 —— 对所有人免费",
+    "Unlimited original images and screenshots": "原图下载与帖子截图不限次数",
     "Timeline and post-page buttons": "时间线与帖子详情页均有按钮",
     "Interface in 25 languages": "界面支持 25 种语言",
     "Future maintenance updates": "后续维护更新",
@@ -74,9 +74,8 @@ PAGES = {
     "0 video re-encoding": "0 次视频重编码",
     "No second compression pass.": "不做第二次压缩。",
     "1 click": "一键下载",
-    "$9.99 once": "$9.99 一次付清",
-    "3 free every day": "每天免费 3 次",
-    "Real videos and GIFs before you decide.": "先真正下载几个视频和 GIF，再决定。",
+    "$4.99 once": "$4.99 一次付清",
+    "Try any feature before you decide.": "任何功能都可以先试再决定。",
     "Planned lifetime access. No subscription.": "计划中的永久使用权。无订阅。",
     "Browse normally": "照常刷推",
     "Browse normally. Posts with images, a video or a GIF get a download button; every non-promoted post gets a screenshot button. The extension confirms what is actually downloadable before offering it.":
@@ -121,13 +120,13 @@ PAGES = {
     "No. It does not bypass private accounts, paywalls, DRM, login restrictions, geographic restrictions, or other access controls.":
         "不能。它不绕过私密账号、付费墙、DRM、登录限制、地域限制或任何其它访问控制。",
     "Is payment available now?": "现在可以付费了吗？",
-    "Not yet. The planned offer is unlimited free image downloads and screenshots, 3 free video or GIF downloads a day, and $9.99 once for lifetime access with no daily limit — $5.99 during the first month after launch. Checkout opens only after payment-provider compliance review and full purchase-flow testing.":
-        "还不行。计划的方案是：图片下载和截图无限免费，视频或 GIF 每天免费下载 3 次，$9.99 一次付清后永久不限次数，上线首月为 $5.99。结算只会在支付服务商合规审核通过、且购买全流程测试完成之后开放。",
+    "Not yet. The planned offer is 3 free trial saves in total, across videos, GIFs, images and screenshots, then $4.99 once for unlimited lifetime access. Checkout opens only after payment-provider compliance review and full purchase-flow testing.":
+        "还不行。计划的方案是：视频、GIF、图片和截图合计可免费试用 3 次，之后 $4.99 一次付清，永久不限次数。结算只会在支付服务商合规审核通过、且购买全流程测试完成之后开放。",
     "Is it already in the Chrome Web Store?": "它已经上架 Chrome 应用商店了吗？",
     "Not yet. The extension is in local product testing while the website, policies, payment review, and store materials are completed.":
         "还没有。扩展正在本地进行产品测试，同时完善网站、政策、支付审核与商店素材。",
-    "Saving original images and screenshotting posts stay free forever — no quota, no account. Video and GIF downloads are free 3 times a day; one payment removes the limit for good. No subscription, no credits, no artificial quality limits, no recurring billing. A launch price of $5.99 is planned for the first month.":
-        "下载原图和帖子截图永久免费，不限次数、不需要账号。视频与 GIF 每天免费下载 3 次，一次付费后永久不限次数。无订阅、无积分、无人为画质限制、无重复扣款。上线首月计划采用 $5.99 的首发价。",
+    "Your first 3 saves are free — any mix of videos, GIFs, images and screenshots, no account needed. After that, one payment unlocks everything for good. No subscription, no credits, no artificial quality limits, no recurring billing.":
+        "前 3 次保存免费，视频、GIF、图片和截图任选，不需要账号。之后一次付费，永久解锁全部功能。无订阅、无积分、无人为画质限制、无重复扣款。",
 },
 "privacy.html": {
     "Privacy Policy — Save for X": "隐私政策 — Save for X",
@@ -291,8 +290,8 @@ PAGES = {
     "What has been verified": "已经验证的内容",
     "Remaining launch gates": "上线前尚待完成的闸门",
     "Contact status": "联系方式的状态",
-    "The extension identifies eligible public X posts, places its buttons inside X's own icon row, downloads the highest-bitrate direct MP4 without transcoding, converts GIF posts into real .gif files locally, and captures a whole post as a PNG.":
-        "扩展能够识别符合条件的公开 X 帖子，把按钮放进 X 自己的图标行，下载最高码率的直连 MP4 且不转码，在本地把 GIF 帖转换成真正的 .gif 文件，并把整条帖子截取为 PNG。",
+    "The extension identifies eligible public X posts, places its buttons inside X's own icon row, downloads images at original size and the highest-bitrate direct MP4 without transcoding, converts GIF posts into real .gif files locally, and captures a whole post as a PNG.":
+        "扩展能够识别符合条件的公开 X 帖子，把按钮放进 X 自己的图标行，下载原尺寸图片和最高码率的直连 MP4 且不转码，在本地把 GIF 帖转换成真正的 .gif 文件，并把整条帖子截取为 PNG。",
     "Screenshots and GIF conversion run entirely on the user's device. Live payment, launch-list collection and Chrome Web Store installation are not enabled yet.":
         "截图与 GIF 转换完全在用户设备上运行。正式支付、上线通知收集与 Chrome 应用商店安装尚未开放。",
     "96 automated tests and syntax validation pass.": "96 项自动化测试与语法校验全部通过。",
